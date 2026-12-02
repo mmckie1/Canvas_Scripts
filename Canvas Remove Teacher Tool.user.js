@@ -1,6 +1,5 @@
 // ==UserScript==
 // @name         Canvas Teacher Bulk Remove Enrollments Tool
-// @namespace    https://github.com/sukotsuchido/CanvasUserScripts
 // @version      2.11
 // @description  A Canvas UserScript to bulk remove teacher enrollments from a course.
 // @author       Morgan H. McKie (mmckie@fiu.edu)
